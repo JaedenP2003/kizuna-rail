@@ -406,14 +406,30 @@ article.confirmation-page {
 }
 
 @media print {
-    article.confirmation-page {
-        .confirmation-actions {
-            display: none;
-        }
+  header, footer, nav, .sidebar, .print-btn, .btn, .no-print {
+    display: none !important;
+  }
 
-        .confirmation-header {
-            background-color: white;
-            border: 2px solid var(--clr-primary);
-        }
-    }
+  body, html {
+    background: #fff !important;
+    color: #000 !important;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-size: 12pt;
+  }
+
+  .confirmation-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 20px !important;
+    box-shadow: none !important; /* Remove dropshadows */
+    page-break-inside: avoid; /* Keeps the container intact on one page */
+  }
+
+  @page {
+    size: auto;
+    margin: 10mm; /* Clean standard margins */
+  }
 }

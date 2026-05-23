@@ -1,3 +1,31 @@
+#filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+
+    align-items: end;
+    margin-bottom: 2rem;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-group:first-child {
+    justify-self: start;
+}
+
+.filter-group:last-child {
+    justify-self: end;
+}
+
+#filters button {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-top: 1rem;
+}
+
 .routes-grid {
     display: flex;
     flex-direction: column;
